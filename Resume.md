@@ -1,1 +1,1 @@
-[[https://github.com/mfainshtein4/OnlinePortfolio/resume.png|alt=resume]]
+[[https://github.com/mfainshtein4/OnlinePortfolio/master/resume.png|alt=resume]]
