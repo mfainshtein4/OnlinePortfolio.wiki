@@ -1,1 +1,1 @@
-[[https://github.com/mfainshtein4/OnlinePortfolio/blob/master/UML.png]]
+[[https://github.com/mfainshtein4/OnlinePortfolio/blob/master/UML.jpeg]]
