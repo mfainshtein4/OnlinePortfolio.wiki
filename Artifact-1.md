@@ -7,6 +7,6 @@ This iteration calls my FindNeighbour function that modifies the value of the pi
 
 [[https://github.com/mfainshtein4/OnlinePortfolio/blob/master/findNeighbor.png]]
 
-This results in the following
+This results in the following.
 
 [[https://github.com/mfainshtein4/OnlinePortfolio/blob/master/result.png]]
