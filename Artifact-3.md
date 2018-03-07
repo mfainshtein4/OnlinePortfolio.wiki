@@ -1,1 +1,3 @@
-temp
+During my work term at Seneca College I secured a position at Fundscraper. I stayed there for two work terms and made a good impression with the team. Upon request I was drafted a letter of recommendation by my project lead Terence Cheng.
+
+The letter can be found here:[[https://github.com/mfainshtein4/OnlinePortfolio/blob/master/Max%20Fainshtein%20-%20Fundscraper%20Letter%20of%20Reference%20-%20Mar-06-18.docx]]
